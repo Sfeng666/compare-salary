@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "pa-pittsburgh",
+  "label": "Pittsburgh, PA",
+  "city": "Pittsburgh",
+  "state": "PA",
+  "fips": "42003",
+  "researchedAt": "2026-12-10T05:16:00.491Z",
+  "license": "CC-BY-NC-SA-4.0",
+  "sources": [
+    {
+      "title": "Published GeoNames county mapping",
+      "url": "https://siyuanfeng.com/compare-salary/data/cities.json",
+      "quote": "{\"city\":\"Pittsburgh\",\"state\":\"PA\",\"fips\":\"42003\",\"population\":304391}",
+      "retrievedAt": "2026-12-10T05:16:00.491Z",
+      "fields": [
+        "fips"
+      ]
+    },
+    {
+      "title": "Local tax authority",
+      "url": "https://www.slc.gov/ed/economic-development-information-taxes/",
+      "quote": "No local governments in Utah assess an income tax.",
+      "retrievedAt": "2026-12-10T05:16:00.491Z",
+      "fields": [
+        "localTax"
+      ]
+    }
+  ],
+  "localTax": {
+    "year": 2026,
+    "verified": true,
+    "coverage": "complete_resident_and_work_city",
+    "income": [],
+    "occupational": []
+  }
+}
