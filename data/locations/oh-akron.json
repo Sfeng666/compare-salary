@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "oh-akron",
+  "label": "Akron, OH",
+  "city": "Akron",
+  "state": "OH",
+  "fips": "39153",
+  "researchedAt": "2026-12-17T22:01:12.293Z",
+  "license": "CC-BY-NC-SA-4.0",
+  "sources": [
+    {
+      "title": "Published GeoNames county mapping",
+      "url": "https://siyuanfeng.com/compare-salary/data/cities.json",
+      "quote": "{\"city\":\"Akron\",\"state\":\"OH\",\"fips\":\"39153\",\"population\":197542}",
+      "retrievedAt": "2026-12-17T22:01:12.293Z",
+      "fields": [
+        "fips"
+      ]
+    },
+    {
+      "title": "City of Akron municipal income tax",
+      "url": "https://www.akronohio.gov/departments/finance/income_taxes/individual_joint_filers.php",
+      "quote": "Effective January 1, 2018, the income tax rate for the city of Akron as well as the four JEDDs is 2.5%. All residents and partial year residents 18 years of age and older are required to file a tax return regardless of whether or not any tax is due.",
+      "retrievedAt": "2026-12-17T22:01:12.293Z",
+      "fields": [
+        "localTax"
+      ]
+    }
+  ],
+  "localTax": {
+    "year": 2026,
+    "verified": true,
+    "coverage": "complete_resident_and_work_city",
+    "income": [
+      {
+        "rate": 0.025,
+        "exemption_per_person": 0
+      }
+    ],
+    "occupational": []
+  }
+}
